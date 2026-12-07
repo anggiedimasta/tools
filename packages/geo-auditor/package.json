@@ -1,0 +1,20 @@
+{
+  "name": "geo-auditor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "geo-auditor": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "serve": "bun run src/serve.ts",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "typescript": "^5.7.0"
+  }
+}

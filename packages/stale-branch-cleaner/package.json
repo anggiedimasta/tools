@@ -1,0 +1,21 @@
+{
+  "name": "stale-branch-cleaner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "stale-branch-cleaner": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "serve": "bun run src/serve.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "typescript": "^5.7.0"
+  }
+}

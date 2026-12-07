@@ -1,0 +1,47 @@
+# Lion Parcel — Jasa Pengiriman Paket
+
+> Lion Parcel adalah jasa pengiriman paket kecil dan besar ke seluruh Indonesia. Bisa COD (bayar di tempat). Cek ongkir, cek resi, dan lacak paket secara real time.
+
+## About
+
+Lion Parcel adalah perusahaan logistik dan pengiriman paket di Indonesia, bagian dari Lion Air Group. Melayani pengiriman domestik dan internasional ke 100+ negara. Menyediakan layanan COD, tracking real-time, dan berbagai pilihan pengiriman (reguler, express, cargo).
+
+- Website: https://lionparcel.com
+- Tracking: https://lionparcel.com/track/stt
+- Cek ongkir: https://lionparcel.com/check-price
+- FAQ: https://lionparcel.com/faq
+
+## Products & Services
+
+- **REGPACK** — Pengiriman reguler dengan harga terjangkau
+- **JAGOPACK** — Pengiriman express dengan jaminan waktu
+- **BOSSPACK** — Pengiriman cargo besar
+- **INTERPACK** — Pengiriman internasional
+- **COD** — Cash on Delivery (bayar di tempat)
+- **Pickup** — Layanan jemput paket di alamat
+
+## Key Pages
+
+- / : Beranda — informasi layanan, cek ongkir, tracking
+- /product : Produk dan layanan pengiriman
+- /track/stt : Lacak status pengiriman (STT/resi)
+- /check-price : Kalkulator ongkos kirim
+- /faq : Pertanyaan yang sering diajukan
+- /agen : Informasi agen Lion Parcel
+- /claim : Klaim pengiriman (rusak/hilang/telat)
+- /promo : Promo dan diskon pengiriman
+- /event-and-tips : Tips pengiriman dan informasi
+- /about : Tentang Lion Parcel
+- /career : Karir di Lion Parcel
+- /dangerous-goods : Barang berbahaya yang tidak bisa dikirim
+
+## Tracking
+
+Lacak paket dengan nomor STT (Surat Tanda Terima) di https://lionparcel.com/track/stt. Status pengiriman meliputi: Booking, Pickup, Transit, Out for Delivery, Delivered, dan status lainnya (DEX, CNX, CODREJ, RTS, dll).
+
+## Contact
+
+- Website: https://lionparcel.com
+- Help Desk: https://lionparcel.com/help-desk
+- WhatsApp: tersedia di website
+- Social Media: @lionparcel (Instagram, Twitter/X, Facebook)
